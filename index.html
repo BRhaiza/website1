@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js">
+
+    </script>
+
+
+    <script>
+        $(document).ready(function(){
+            $("a").on('click', function(event){
+                if(this.hash !==""){
+                    event.preventDefault();
+                    var hash=this.hash;
+
+                    $('html, body').animate({
+                        scrollTop:$(hash).offset().top
+                    }, 800, function(){
+                        window.location.hash = hash;
+                    });
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="banner" id="home">
+        <div class="navbar">
+            <div class="logo">SERPENCE PORTFOLIO</div>
+            <img src="img/homelogo.png" width="150px" height="50%">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#news">NEWS</a></li>
+                <li><a href="#about">ABOUT THE ARTIST</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h1 class="glow">WELCOME TO MY PORTFOLIO</h1>
+            <p>For more information please visit my other social media accounts.</p>
+
+            <div class="buttons">
+                <button type="button"><span></span>READ MORE</button>
+                <button type="button"><span></span>WATCH MORE</button>
+            </div>
+        </div>
+    </div>
+
+
+        <div class="blog-section" id="news">
+            <div class="section-content">
+                <div class="title">
+                    <h2>Serpence News</h2>
+                    <p>Important Piece by Serpence</p>
+                </div>
+    
+                <div class="cards">
+                    <div class="card">
+                        <div class="image-section">
+                            <img src="img/Nimg1.png">
+                        </div>
+                        <div class="article">
+                            <h4>My First Contest Where I Won.</h4>
+                            <p>I just joined for fun since the character that we participants need
+                                 to draw is quite interesting. And surprisingly, I won.</p>
+                        </div>
+    
+                        <div class="blog-view">
+                            <a href="" class="button">Read More..</a>
+                        </div>
+    
+                        <div class="creation-date">
+                            <p>Creation-Date: April 2020</p>
+                        </div>
+                    </div>
+    
+                    <div class="card">
+                        <div class="image-section">
+                            <img src="img/Nimg2.png">
+                        </div>
+                        <div class="article">
+                            <h4>My First Commisioned Piece I sold.</h4>
+                            <p>A client approached me asking me to draw a certain character, and here it is.
+                                I sold it at P700. 
+                            </p>
+                        </div>
+    
+                        <div class="blog-view">
+                            <a href="" class="button">Read More..</a>
+                        </div>
+    
+                        <div class="creation-date">
+                            <p>Creation-Date: December 2019</p>
+                        </div>
+                    </div>
+    
+                    <div class="card">
+                        <div class="image-section">
+                            <img src="img/Nimg3.png">
+                        </div>
+                        <div class="article">
+                            <h4>CITE Teachers Illustration</h4>
+                            <p>Our department chairman approached me and tasked me to draw all of 
+                                the CITE teachers. I was challenged at first but as soon as I finished it and saw how 
+                                happy the people are about my art, it became a memorable piece for me.
+                            </p>
+                        </div>
+    
+                        <div class="blog-view">
+                            <a href="" class="button">Read More..</a>
+                        </div>
+    
+                        <div class="creation-date">
+                            <p>Creation-Date: October 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section" id="about">
+            <div class="heading">
+                <h1>About Serpence</h1>
+                <p>This page contains information about Serpence</p>
+            </div>
+
+            <div class="container">
+                <section class="about">
+                    <div class="about-image">
+                        <img src="img/aboutimg.png">
+                    </div>
+
+                    
+
+                    <div class="about-content">
+
+                        <h2>Serpence Information</h2>
+                        <p>Serpence's real name is Rhaiza Nicole Barzo, a 20 years old artist based in the 
+                        Philippines. Serpence was an aspiring artist ever since she was a kid. Digital arts 
+                        went inside of her life when she was 16 years old, and up until now she is doing her best
+                        to become what she wants. Although there are things she doesn't know yet, what she knows is that 
+                        she will never give up and reach her goals.
+                        </p>
+
+                        <div class="read-more">
+                            <h6><span></span>READ MORE</h6>
+                        </div>
+                    </div>
+
+                    
+                </section>
+            </div>
+        </div>
+
+
+        <div class="gallery" id="gallery">
+            <input type="radio" name="photos" id="check1" checked>
+            <input type="radio" name="photos" id="check2">
+            <input type="radio" name="photos" id="check3">
+            <input type="radio" name="photos" id="check4">
+
+            <div class="gallery-container">
+                <h1>ART GALLERY</h1>
+                <div class="top-content">
+                    <h3>Art Gallery</h3>
+                    <label for="check1">All Arts</label>
+                    <label for="check2">Commissions</label>
+                    <label for="check3">DTIYS</label>
+                    <label for="check4">Personal Arts</label>
+                </div>
+
+                <div class="photo-gallery">
+                    <div class="pic comms">
+                        <img src="img/comms1.png">
+                    </div>
+
+                    <div class="pic dtiys">
+                        <img src="img/dt1.png">
+                    </div>
+
+                    <div class="pic parts">
+                        <img src="img/pa1.png">
+                    </div>
+
+                    <div class="pic comms">
+                        <img src="img/comms2.png">
+                    </div>
+
+                    <div class="pic dtiys">
+                        <img src="img/dt2.png">
+                    </div>
+
+                    <div class="pic parts">
+                        <img src="img/pa2.png">
+                    </div>
+
+                    <div class="pic comms">
+                        <img src="img/comms3.png">
+                    </div>
+
+                    <div class="pic dtiys">
+                        <img src="img/dt3.png">
+                    </div>
+
+                    <div class="pic parts">
+                        <img src="img/pa3.png">
+                    </div>
+
+                    <div class="pic comms">
+                        <img src="img/comms4.png">
+                    </div>
+
+                    <div class="pic dtiys">
+                        <img src="img/dt4.png">
+                    </div>
+
+                    <div class="pic parts">
+                        <img src="img/pa4.png">
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+
+        </div>
+
+    
+</body>
+</html>
